@@ -103,3 +103,22 @@
 
   * **Medida:** 100% de documentos cifrados; auditoría log registra acceso y modificaciones.
 
+* **6. Árbol de priorización de atributos de calidad**
+
+Prioridad Alta
+├─ Disponibilidad
+├─ Seguridad
+├─ Rendimiento (tiempo de respuesta)
+
+
+Prioridad Media
+├─ Escalabilidad
+├─ Usabilidad/Accesibilidad
+
+
+Prioridad Baja (pero requerida)
+├─ Mantenibilidad/Extensibilidad
+├─ Portabilidad
+
+**Criterio de priorización:** Disponibilidad y seguridad se priorizan por impacto directo en confianza ciudadana y cumplimiento legal; rendimiento por experiencia de usuario; escalabilidad para soportar picos; usabilidad para adopción.
+
