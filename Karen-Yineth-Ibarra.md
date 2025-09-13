@@ -1,4 +1,4 @@
-# Parcial_1 - Karen Yineth Ibarra Guzmán 
+# Parcial_1 
 
 **1. Requerimientos funcionales (5)**
 
