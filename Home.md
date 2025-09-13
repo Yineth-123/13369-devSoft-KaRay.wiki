@@ -103,22 +103,24 @@
 
   * **Medida:** 100% de documentos cifrados; auditoría log registra acceso y modificaciones.
 
-* **6. Árbol de priorización de atributos de calidad**
+**6. Árbol de priorización de atributos de calidad**
 
-Prioridad Alta
-├─ Disponibilidad
-├─ Seguridad
-├─ Rendimiento (tiempo de respuesta)
+                Atributos de Calidad
+                          │
+        ┌─────────────────┼───────────────────┐
+        │                 │                   │
+   Seguridad         Rendimiento          Usabilidad
+        │                 │                   │
+        │                 │                   │
+Escalabilidad     Interoperabilidad     Accesibilidad
 
 
-Prioridad Media
-├─ Escalabilidad
-├─ Usabilidad/Accesibilidad
+*  Explicación 
+1. **Seguridad**: Es el atributo más crítico porque se manejan datos personales y documentos sensibles de los ciudadanos.  
+2. **Rendimiento**: Es esencial en momentos de alta concurrencia, como fechas de pago de impuestos.  
+3. **Usabilidad**: La plataforma debe ser fácil de usar para todo ciudadano, sin necesidad de capacitación.  
+4. **Escalabilidad**: Permite que el sistema crezca e integre nuevos servicios en el futuro.  
+5. **Interoperabilidad**: Asegura que la plataforma pueda comunicarse con los sistemas existentes de la administración pública.  
 
 
-Prioridad Baja (pero requerida)
-├─ Mantenibilidad/Extensibilidad
-├─ Portabilidad
-
-**Criterio de priorización:** Disponibilidad y seguridad se priorizan por impacto directo en confianza ciudadana y cumplimiento legal; rendimiento por experiencia de usuario; escalabilidad para soportar picos; usabilidad para adopción.
 
