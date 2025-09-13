@@ -1,8 +1,8 @@
 # Parcial_1 - Karen Yineth Ibarra Guzmán 
 
-* 1. Requerimientos funcionales (5)
+**1. Requerimientos funcionales (5)**
 
- * Registro de usuarios: El sistema permitirá a los ciudadanos crear una cuenta con verificación por correo electrónico y/o número de teléfono.
+ * **Registro de usuarios:** El sistema permitirá a los ciudadanos crear una cuenta con verificación por correo electrónico y/o número de teléfono.
 
  * Radicación de solicitudes: Los usuarios podrán crear y enviar solicitudes (formularios) con campos obligatorios y adjuntar documentos escaneados (PDF/JPEG).
 
