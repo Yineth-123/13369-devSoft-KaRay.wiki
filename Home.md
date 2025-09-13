@@ -105,7 +105,7 @@
 
 **6. Árbol de priorización de atributos de calidad**
 
-                Atributos de Calidad
+                 Atributos de Calidad
                           │
         ┌─────────────────┼───────────────────┐
         │                 │                   │
@@ -113,6 +113,9 @@
         │                 │                   │
         │                 │                   │
 Escalabilidad     Interoperabilidad     Accesibilidad
+
+
+
 
 
 *  Explicación 
