@@ -105,14 +105,17 @@
 
 **6. Árbol de priorización de atributos de calidad**
 
-                 Atributos de Calidad
-                          │
-        ┌─────────────────┼───────────────────┐
-        │                 │                   │
-   Seguridad         Rendimiento          Usabilidad
-        │                 │                   │
-        │                 │                   │
-Escalabilidad     Interoperabilidad     Accesibilidad
+                   Atributos de Calidad
+                            │
+        ┌───────────┬─────────────┬─────────────┐
+        │           │             │             │
+   Seguridad   Rendimiento   Usabilidad   Escalabilidad
+                                            │
+                                            │
+                                  ┌─────────┴─────────┐
+                                  │                   │
+                         Interoperabilidad     Accesibilidad
+
 
 
 
